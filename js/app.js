@@ -97,7 +97,7 @@ function tally() {
   const n = state.lost.length;
   if (state.back) {
     const what = state.back.all.length > 1 ? 'They came' : `The ${lower(short(state.back.all[0]))} came`;
-    if (n) line(`${what} back. `, n, ` did not.`); else line(`${what} back in time.`);
+    if (n) line(`${what} back. `, n, ` did not.`); else line(`${what} back. All still here.`);
   } else if (state.last >= 0 && state.run && !state.solved) {
     const who = state.taken.size > 1 ? `${state.taken.size} taken. ` : `${short(state.last)} ${plural(state.last) ? 'are' : 'is'} gone. `;
     const done = !state.playing;
