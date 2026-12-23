@@ -87,7 +87,7 @@ export class Plate {
   }
   resize(w, h, box) {
     const gl = this.gl, dpr = Math.min(devicePixelRatio || 1, 2);
-    Object.assign(this, { w, h, dpr }); this.c.width = Math.round(w * dpr); this.c.height = Math.round(h * dpr);
+    Object.assign(this, { w, h, dpr, box }); this.c.width = Math.round(w * dpr); this.c.height = Math.round(h * dpr);
     gl.bindTexture(gl.TEXTURE_2D, this.ft);
     gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, this.c.width, this.c.height, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);

@@ -252,7 +252,7 @@ function layout() {
   const head = small ? 128 : clamp(W * 0.052, 38, 74) + 44, foot = small ? 98 : W <= 1180 ? 58 : 18;
   const inner = [box[0] + (small ? 12 : 34), box[1] + head, box[2] - (small ? 12 : 34), box[3] - foot];
   ({ spots, S } = arrange(state.web, art, inner, small ? 0.4 : 1));
-  state.named = S > 66; $('#labels').style.fontSize = clamp(S * 0.17, 12, 16) + 'px';
+  state.named = S > 50; $('#labels').style.fontSize = clamp(S * 0.17, 12, 16) + 'px';
   fit();
   labels.forEach((l, i) => { const p = spots[i]; l.style.left = p.x + 'px'; l.style.top = Math.min(p.y + p.h / 2 + 3, p.y + p.rowH * 0.5) + 'px'; });
   if (state.named) apart();
@@ -260,7 +260,7 @@ function layout() {
 // names that would touch: the later one steps below the earlier
 function apart() {
   const b = labels.map((l, i) => ({ l, i, x: l.offsetLeft - l.offsetWidth / 2, w: l.offsetWidth, y: l.offsetTop, h: l.offsetHeight })).sort((p, q) => p.x - q.x);
-  for (let q = 1; q < b.length; q++) for (let k = 0; k < q; k++) if (b[k].x + b[k].w + 5 > b[q].x && Math.abs(b[k].y - b[q].y) < b[q].h) { b[q].y = b[k].y + b[k].h; b[q].l.style.top = b[q].y + 'px'; }
+  for (let q = 1; q < b.length; q++) for (let k = 0; k < q; k++) if (b[k].x + b[k].w + 5 > b[q].x && Math.abs(b[k].y - b[q].y) < b[q].h) { b[q].y = b[k].y + b[k].h; const p = spots[b[q].i]; if (b[q].y > plate.box[3] - 24) b[q].y = p.y - p.h / 2 - b[q].h; b[q].l.style.top = b[q].y + 'px'; }
 }
 function ticks() {
   $('#ticks').replaceChildren(...state.run.deaths.filter((d) => d.cause !== 'removed').map((d) => { const i = el('i'); i.style.left = (uAt(d.t) / state.until) * 100 + '%'; i.dataset.t = d.t; return i; }));
