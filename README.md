@@ -49,3 +49,7 @@ node test/tuesday.mjs     # against a real lake, where it fails
 ## Data and credits
 
 See [SOURCES.md](SOURCES.md).
+
+## The start page
+
+`index.html` is the start page: what this is, how to use it, then Start. The project itself is `play.html` beside it. The start page is written by [`start/make.mjs`](https://github.com/amogh-code/amogh-code.github.io/tree/main/start) in the home page repo, so change it there. Links with a `?` or `#` skip straight to `play.html`.

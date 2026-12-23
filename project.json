@@ -1,6 +1,7 @@
 {
   "title": "Extinction Web",
   "words": "Extinction web",
+  "play": "play.html",
   "what": ["Take one species out of a real food web and watch what falls with it.", "Four real places in Florida and the Chesapeake, with 33 to 122 living things each, printed like a Victorian blueprint. Pull one off the sheet and the rest go hungry, turn yellow and fade to ghosts. The surprise is which ones matter."],
   "pictures": [
     { "src": "shots/marsh.jpg", "say": "The Everglades, whole" },
