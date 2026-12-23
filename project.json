@@ -1,0 +1,32 @@
+{
+  "title": "Extinction Web",
+  "words": "Extinction web",
+  "what": ["Take one species out of a real food web and watch what falls with it.", "Four real places in Florida and the Chesapeake, with 33 to 122 living things each, printed like a Victorian blueprint. Pull one off the sheet and the rest go hungry, turn yellow and fade to ghosts. The surprise is which ones matter."],
+  "pictures": [
+    { "src": "shots/marsh.jpg", "say": "The Everglades, whole" },
+    { "src": "shots/collapse.jpg", "say": "Without its slime" },
+    { "src": "shots/why.jpg", "say": "Why the kite died" },
+    { "src": "shots/size.jpg", "say": "Sized by damage" },
+    { "src": "shots/bay.jpg", "say": "Florida Bay, 125 entries" }
+  ],
+  "use": ["Press Show me.", "Drag any species off the sheet, or tap it first to see what it eats and feeds.", "Tap a ghost to see the chain that killed it.", "Put it back, and see who returns.", "Try the six puzzles. The last one is to sink Florida Bay in three."],
+  "built": ["Every place starts from a measured balance. Ecologists weighed each living thing and how much carbon it passes to its eaters. The model holds exactly still until you touch it.", "Then a set of linked equations takes over. Each species grows by eating and shrinks through living costs and being eaten, and hungry hunters lean on whatever is left. Slime lives for days and trees for decades, so a stiff solver takes tiny steps when things move fast and long ones when they don't.", "Every death has a reason. The engine adds up lost meals and extra hunting for each species, so a ghost can tell you exactly which chain killed it.", "The sheet is a cyanotype. Anna Atkins laid seaweed on blue paper in the sun in 1843, and here each species is a print. When it dies, the sun gets in and its print turns blue."],
+  "stack": [
+    { "name": "Plain JavaScript", "why": "the whole site, with no framework and no build step" },
+    { "name": "WebGL 2", "why": "draws the paper, the prints and up to 2,000 feeding threads" },
+    { "name": "Web Workers", "why": "solve the equations without freezing the page" },
+    { "name": "Web Audio", "why": "plays a note for each loss, if you turn sound on" },
+    { "name": "Python", "why": "converted the published data and made the prints" },
+    { "name": "GitHub Pages", "why": "hosts it, with no server behind it" }
+  ],
+  "research": [
+    { "text": "The feeding data for all four places come from published ecosystem studies, collected in one open library.", "source": "Borrett and Lau, enaR", "url": "https://github.com/cran/enaR" },
+    { "text": "Prey hide, so hunters can't reach all of them at once. That idea sets how fast hunger spreads here.", "source": "Foraging arena theory, Ecopath with Ecosim textbook", "url": "https://pressbooks.bccampus.ca/ewemodel/chapter/foraging-arena-theory/" },
+    { "text": "The worst possible order of losses for the Benguela sea. This code finds the same score, 0.9798.", "source": "Allesina and Pascual, 2009", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2725316" },
+    { "text": "How many losses halve a food web. One of three test webs matched the published curve for random loss, and two broke sooner.", "source": "Dunne, Williams and Martinez, 2002", "url": "https://theodatasci.github.io/biblio/dunne-2002.pdf" },
+    { "text": "The size of the three Florida webs, used to check that the data arrived whole.", "source": "Bellingeri and Bodini, 2011", "url": "https://arxiv.org/pdf/1110.2519" },
+    { "text": "A real lake that lost its minnows. The model gets it wrong, and the page says so.", "source": "Tuesday Lake data, in cheddar", "url": "https://github.com/cran/cheddar" }
+  ],
+  "limits": ["It misses how hunters hold others down. In a real lake a water flea rose almost sevenfold after the fish were changed. The model says 2%.", "The counts move. With its settings shuffled, losing the slime took anywhere from 6 to 47 species.", "It only knows about meals, not shelter, disease, seasons or storms.", "It is a way to understand food webs, not a forecast for the real Everglades.", "Tested in Chrome at desktop and phone sizes. Not yet tried in Safari or on a real phone."],
+  "know": ["Lose the panther and nothing falls. Lose the slime and 36 fall.", "Put the slime back, and those 36 stay gone.", "One lost alga costs Florida Bay 4 species. A second makes it 25."]
+}

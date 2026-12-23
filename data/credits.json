@@ -1,0 +1,686 @@
+[
+{
+"name": "Acer",
+"by": "Fcb981 (vectorized by T. Michael Keesey)",
+"license": "by-sa",
+"uid": "25e1de47-8f26-4ae0-beda-44bbdc079934"
+},
+{
+"name": "Actiniidae",
+"by": "T. Michael Keesey",
+"license": "zero",
+"uid": "759759f0-a1c7-43b5-ac6b-df06a7f46a26"
+},
+{
+"name": "Actitis hypoleucos",
+"by": "Rebecca Groom",
+"license": "by",
+"uid": "55ef874a-f0aa-4796-9dec-416d43a9e833"
+},
+{
+"name": "Adephaga",
+"by": "T. Michael Keesey (vectorization); Yves Bousquet (photography)",
+"license": "by",
+"uid": "becb252d-fd39-4124-97c8-208aa5d448db"
+},
+{
+"name": "Alcedo atthis",
+"by": "Steven Traver",
+"license": "zero",
+"uid": "632580ed-9bf0-4e01-b3b6-3cf31fcf417e"
+},
+{
+"name": "Ameiurus melas",
+"by": "Duane Raver (vectorized by T. Michael Keesey)",
+"license": "mark",
+"uid": "7a6448e5-09c4-40c8-8378-599d7f974bfe"
+},
+{
+"name": "Amia calva",
+"by": "Duane Raver (vectorized by T. Michael Keesey)",
+"license": "mark",
+"uid": "c957bd69-9ca4-465e-b86e-f28824ab739d"
+},
+{
+"name": "Anas fulvigula",
+"by": "Sharon Wegner-Larsen",
+"license": "zero",
+"uid": "cf522e02-35cc-44f5-841c-0e642987c2e4"
+},
+{
+"name": "Anas platyrhynchos",
+"by": "Sharon Wegner-Larsen",
+"license": "zero",
+"uid": "d20848dc-7587-4a4e-8abd-3cc69c7a0f23"
+},
+{
+"name": "Anatidae",
+"by": "Michael Scroggie",
+"license": "zero",
+"uid": "dc45103f-fbd1-427d-b4a7-0f02f3af2417"
+},
+{
+"name": "Anguilla rostrata",
+"by": "Steven Traver",
+"license": "zero",
+"uid": "629e1135-d0c5-4f02-bb13-8cbf63e48692"
+},
+{
+"name": "Anhinga",
+"by": "L. Shyamal",
+"license": "by-sa",
+"uid": "831e1a34-e5eb-4bcc-b717-8c4c6b264019"
+},
+{
+"name": "Anisoptera",
+"by": "Gareth Monger",
+"license": "by",
+"uid": "ce57b692-e1e0-468e-a025-8c10ceebca22"
+},
+{
+"name": "Annelida",
+"by": "Noah Schlottman, photo by Casey Dunn",
+"license": "by-sa",
+"uid": "e7d59ad8-887c-4017-bad5-6e2b5b167dc6"
+},
+{
+"name": "Anolis carolinensis",
+"by": "Sarah Werning",
+"license": "by",
+"uid": "f94f7523-3c95-4520-a8cf-a8313ca95b5a"
+},
+{
+"name": "Araneae",
+"by": null,
+"license": "zero",
+"uid": "882a9d18-5724-44a9-b439-1b2686339a00"
+},
+{
+"name": "Ardea cinerea",
+"by": "Rebecca Groom",
+"license": "by",
+"uid": "9b0855e1-4ca1-44e4-939a-d8d20c80cbce"
+},
+{
+"name": "Ardeinae",
+"by": "L. Shyamal",
+"license": "by-sa",
+"uid": "870b2111-9eef-42e6-9e22-a8f67bbb444a"
+},
+{
+"name": "Armadillidium vulgare",
+"by": "Gareth Monger",
+"license": "by",
+"uid": "d6600a83-dbe0-4bdf-9cc0-5e86caeb5e5c"
+},
+{
+"name": "Asio",
+"by": "Ferran Sayol",
+"license": "zero",
+"uid": "2079bb77-eadb-49dc-950e-96a0514dfa4c"
+},
+{
+"name": "Astacidea",
+"by": "Pearson Scott Foresman (vectorized by T. Michael Keesey)",
+"license": "mark",
+"uid": "bb0a24f2-0ace-4321-82fc-19dcf6711bc1"
+},
+{
+"name": "Asterias rubens",
+"by": "Hans Hillewaert (photo) and T. Michael Keesey (vectorization)",
+"license": "by-sa",
+"uid": "a3dd3044-648c-4e45-93f0-21a156247132"
+},
+{
+"name": "Atelecyclidae",
+"by": "Hans Hillewaert (vectorized by T. Michael Keesey)",
+"license": "by-sa",
+"uid": "890904f1-934b-4886-9f68-45baad6b276a"
+},
+{
+"name": "Australidelphia + Didelphimorphia",
+"by": "Sarah Werning",
+"license": "by",
+"uid": "dde4f926-c04c-47ef-a337-927ceb36e7ef"
+},
+{
+"name": "Bacillariophyceae",
+"by": "Emily Jane McTavish, from Haeckel, E. H. P. A. (1904).Kunstformen der Natur. Bibliographisches",
+"license": "zero",
+"uid": "4924b6bd-cfb8-4d60-a32a-442d02afbe85"
+},
+{
+"name": "Bacilli",
+"by": "Gareth Monger",
+"license": "by",
+"uid": "7944f1b1-5bbd-4ebe-b052-28e529c8a3d9"
+},
+{
+"name": "Bacilli",
+"by": "Gareth Monger",
+"license": "by",
+"uid": "fc45ea4a-2a48-47c0-b494-81c5cae27182"
+},
+{
+"name": "Bacillus subtilis",
+"by": "Gareth Monger",
+"license": "by",
+"uid": "c17f0551-1f30-4b82-af58-ee3c550161aa"
+},
+{
+"name": "Batrachoides surinamensis",
+"by": null,
+"license": "mark",
+"uid": "9cc0d4da-4903-4c68-b93c-00afe68d657b"
+},
+{
+"name": "Bikonta",
+"by": "T. Michael Keesey",
+"license": "zero",
+"uid": "6fe75b0b-1488-4193-8523-f240c2d59575"
+},
+{
+"name": "Brachyura",
+"by": "H. Filhol (vectorized by T. Michael Keesey)",
+"license": "mark",
+"uid": "c80c9f0a-4370-404c-8716-38a684d52239"
+},
+{
+"name": "Buteo jamaicensis",
+"by": "David Orr",
+"license": "mark",
+"uid": "93e8bd48-f8e0-457a-8551-670f2684b7f0"
+},
+{
+"name": "Caelifera",
+"by": "Birgit Lang",
+"license": "zero",
+"uid": "7c142ec5-aebb-495d-80fa-1b575090d5db"
+},
+{
+"name": "Calloselasma rhodostoma",
+"by": "Steven Traver",
+"license": "zero",
+"uid": "f21cdb39-67c2-489e-873c-c2d812f884b5"
+},
+{
+"name": "Cancer bellianus",
+"by": "Jebulon (vectorized by T. Michael Keesey)",
+"license": "mark",
+"uid": "422060a1-0c7f-4428-b645-bdd26d815482"
+},
+{
+"name": "Capitella capitata",
+"by": "Frank Förster (based on a picture by Hans Hillewaert)",
+"license": "by-sa",
+"uid": "b897644f-3992-462f-83d2-aa7b0541307b"
+},
+{
+"name": "Caprimulgidae",
+"by": "Ferran Sayol",
+"license": "zero",
+"uid": "19899811-afff-4ba8-8084-cc7fe762da7e"
+},
+{
+"name": "Caracal + Felis",
+"by": "Roderic Page and Lois Page",
+"license": "mark",
+"uid": "fecaaa06-f6ef-4c60-b972-e8ed48c24df9"
+},
+{
+"name": "Carcharhinus + Galeorhinus",
+"by": null,
+"license": "mark",
+"uid": "7f26031d-169a-4438-8f17-7d5e418f5964"
+},
+{
+"name": "Castor fiber",
+"by": "Steven Traver",
+"license": "zero",
+"uid": "0b9b783b-b537-4fa6-b387-a9ca2d3f7a12"
+},
+{
+"name": "Catharus ustulatus",
+"by": "Sharon Wegner-Larsen",
+"license": "zero",
+"uid": "3afc0b52-46fe-49da-aa60-b3bc046cb9e4"
+},
+{
+"name": "Ceriantharia",
+"by": null,
+"license": "mark",
+"uid": "4024c86b-b3b7-498a-829a-fe234ed0300f"
+},
+{
+"name": "Chiroptera",
+"by": "Yan Wong",
+"license": "zero",
+"uid": "18bfd2fc-f184-4c3a-b511-796aafcc70f6"
+},
+{
+"name": "Chrysaora fuscescens",
+"by": "Mali'o Kodis, photograph by Ching (http://www.flickr.com/photos/36302473@N03/)",
+"license": "by",
+"uid": "c2ee151e-b4e1-4cd8-9d33-3cc81bdbefd2"
+},
+{
+"name": "Ciconia ciconia",
+"by": "L. Shyamal",
+"license": "by-sa",
+"uid": "8691fc60-e7f2-4a69-af65-08461defac6b"
+},
+{
+"name": "Ciliata",
+"by": "Emily Jane McTavish, from http://chestofbooks.com/animals/Manual-Of-Zoology/images/I-Order-Ciliata-41.jpg",
+"license": "zero",
+"uid": "77801963-4647-4921-9c6a-44ab9beb3917"
+},
+{
+"name": "Cingulata",
+"by": "Steven Traver",
+"license": "zero",
+"uid": "5d59b5ce-c1dd-40f6-b295-8d2629b9775e"
+},
+{
+"name": "Cladocera",
+"by": null,
+"license": "mark",
+"uid": "ef7610ee-e767-46d5-a2e5-9e474ed50c10"
+},
+{
+"name": "Closterium kutzingii",
+"by": "Matt Crook",
+"license": "by-sa",
+"uid": "9f786305-f89a-4102-a253-f75a1e763793"
+},
+{
+"name": "Condylura cristata",
+"by": "Didier Descouens (vectorized by T. Michael Keesey)",
+"license": "by-sa",
+"uid": "8b656a93-ecf3-4985-8f4d-1f5c032d1a27"
+},
+{
+"name": "Copepoda + Malacostraca",
+"by": "Hans Hillewaert",
+"license": "by-sa",
+"uid": "0727e6ca-44b7-4fd6-929b-cfcaabf2c429"
+},
+{
+"name": "Crocodylia",
+"by": "B Kimmel",
+"license": "mark",
+"uid": "dffda000-77cb-4251-b837-0cd2ab21ed5b"
+},
+{
+"name": "Crocodylus",
+"by": "Steven Traver",
+"license": "zero",
+"uid": "a796420f-5158-4e96-acbe-e30ef36b26d6"
+},
+{
+"name": "Ctenophora",
+"by": "S.Martini",
+"license": "zero",
+"uid": "27a08157-6943-4faf-9aa3-980249e5c376"
+},
+{
+"name": "Cyanobacteria",
+"by": "Matt Crook",
+"license": "by-sa",
+"uid": "744139c3-6832-43c7-ba95-b59ab139dbfb"
+},
+{
+"name": "Dasyatidae",
+"by": "A. R. McCulloch (vectorized by T. Michael Keesey)",
+"license": "mark",
+"uid": "da785df5-d023-420e-9597-59dbdbc0d29e"
+},
+{
+"name": "Decapoda",
+"by": "Almandine (vectorized by T. Michael Keesey)",
+"license": "by-sa",
+"uid": "afbc3136-8e5d-4417-a8b1-b7e50c09d56b"
+},
+{
+"name": "Dendrocopos major",
+"by": "Steven Traver",
+"license": "zero",
+"uid": "ddd5783c-ded5-48f2-a07d-cc37c83b227b"
+},
+{
+"name": "Dermochelys coriacea",
+"by": "Neil Kelley",
+"license": "zero",
+"uid": "a1fa1020-ec8e-4bb0-94e8-2f678c4fecac"
+},
+{
+"name": "Emberiza bruniceps",
+"by": "L. Shyamal",
+"license": "by-sa",
+"uid": "fb0ae249-66cc-4fce-b668-22ffabcb6bdc"
+},
+{
+"name": "Eumalacostraca",
+"by": "Hans Hillewaert",
+"license": "by-sa",
+"uid": "a838b707-229c-4ced-bf94-e6b10d242162"
+},
+{
+"name": "Euphausia",
+"by": "Steven Haddock • Jellywatch.org",
+"license": "mark",
+"uid": "44a3628d-aafd-45cc-97a6-1cb74bd43dec"
+},
+{
+"name": "Fucus serratus",
+"by": "Yan Wong",
+"license": "zero",
+"uid": "61e2982f-07d4-44db-ac00-27a2d86ca855"
+},
+{
+"name": "Gavia immer",
+"by": "Unknown (photo), John E. McCormack, Michael G. Harvey, Brant C. Faircloth, Nicholas G. Crawford, Travis C. Glenn, Robb T. Brumfield & T. Michael Keesey",
+"license": "by",
+"uid": "ae2506e3-b97d-45d7-a3f9-1bfb1567e1b1"
+},
+{
+"name": "Gopherus agassizii",
+"by": "Andrew A. Farke, shell lines added by Yan Wong",
+"license": "by",
+"uid": "fb405890-27fb-4dbc-b1e5-e7f38a185404"
+},
+{
+"name": "Gruidae",
+"by": "Lauren Anderson",
+"license": "zero",
+"uid": "7f02b605-c87b-4ec2-9e14-011f813c23a4"
+},
+{
+"name": "Gyps fulvus",
+"by": "Birgit Lang",
+"license": "zero",
+"uid": "8744819e-6cbb-4acb-9de3-926b7b4afe80"
+},
+{
+"name": "Haliaeetus leucocephalus",
+"by": "Steve Hillebrand/U. S. Fish and Wildlife Service (source photo), T. Michael Keesey (vectorization)",
+"license": "mark",
+"uid": "804de116-5dbe-4e53-bedb-ddbfb4e895eb"
+},
+{
+"name": "Helix aspersa",
+"by": "Yan Wong from photo by Denes Emoke",
+"license": "zero",
+"uid": "6ee19bb9-2f22-4c45-89dc-48e82818da7f"
+},
+{
+"name": "Helix aspersa",
+"by": "Gareth Monger",
+"license": "by",
+"uid": "cdc067a4-c2cc-4962-b330-2c9d02d245cb"
+},
+{
+"name": "Hexapoda",
+"by": "Birgit Lang",
+"license": "by",
+"uid": "9fee972c-672c-44f3-b812-88d208cfe40a"
+},
+{
+"name": "Hippichthys cyanospilos",
+"by": null,
+"license": "mark",
+"uid": "8d6d3cd0-9046-425b-b78b-540f87be961a"
+},
+{
+"name": "Hippocampus",
+"by": "Kelly",
+"license": "mark",
+"uid": "1ce0d9a9-c644-4cc6-b4b3-02e2e7aa2266"
+},
+{
+"name": "Homarus americanus",
+"by": "Steven Traver",
+"license": "zero",
+"uid": "95269af4-f89b-443d-90a1-a82455866d61"
+},
+{
+"name": "Humulus",
+"by": "Emily Willoughby",
+"license": "by-sa",
+"uid": "8d5c107d-0436-4220-9f2a-b047767951b5"
+},
+{
+"name": "Lepus",
+"by": "Jan A. Venter, Herbert H. T. Prins, David A. Balfour & Rob Slotow (vectorized by T. Michael Keesey)",
+"license": "by",
+"uid": "8930c815-0a3e-4b77-a2da-e7273bccddd7"
+},
+{
+"name": "Liocarcinus vernalis",
+"by": "Hans Hillewaert (vectorized by T. Michael Keesey)",
+"license": "by-sa",
+"uid": "01dd976b-f6e9-4204-bae1-c15a32234f73"
+},
+{
+"name": "Lutra + Mustela",
+"by": null,
+"license": "zero",
+"uid": "a67f24a9-6d75-420c-b437-6817da5cec1a"
+},
+{
+"name": "Meleagris gallopavo",
+"by": "T. Michael Keesey",
+"license": "zero",
+"uid": "101ad9ab-dae8-442f-b102-8109b02b2a69"
+},
+{
+"name": "Mellisuga helenae",
+"by": "Steven Traver",
+"license": "zero",
+"uid": "6da653ca-1baa-4852-b9db-aff15404cbf7"
+},
+{
+"name": "Muridae",
+"by": "Madeleine Price Ball",
+"license": "mark",
+"uid": "6b2b98f6-f879-445f-9ac2-2c2563157025"
+},
+{
+"name": "Mustelidae",
+"by": "Steven Traver",
+"license": "zero",
+"uid": "dca5097d-21ab-407b-aa2e-e4ff3a0bde15"
+},
+{
+"name": "Natator depressus",
+"by": "(after McCulloch 1908)",
+"license": "mark",
+"uid": "c23f793b-36fb-41fb-86b0-2b9eedf2593f"
+},
+{
+"name": "Nematoida",
+"by": "Frank Förster",
+"license": "by-sa",
+"uid": "a68be31e-95e7-415a-8fb2-2a6fd3275cb8"
+},
+{
+"name": "Neobatrachia",
+"by": "Pedro de Siracusa",
+"license": "by-sa",
+"uid": "ab634da1-0c7c-4dd6-8580-e7f8ae671375"
+},
+{
+"name": "Nitzschia",
+"by": "Matt Crook",
+"license": "by-sa",
+"uid": "d67c2450-fe57-4f18-a2aa-eba20a497bf2"
+},
+{
+"name": "Odocoileus virginianus",
+"by": "Tracy A. Heath",
+"license": "zero",
+"uid": "56f6fdb2-15d0-43b5-b13f-714f2cb0f5d0"
+},
+{
+"name": "Ophiurida",
+"by": "Noah Schlottman, photo from Casey Dunn",
+"license": "by-sa",
+"uid": "f95dea80-ead0-4948-8ec7-14edf912ea87"
+},
+{
+"name": "Oscillatoriaceae",
+"by": "Matt Crook",
+"license": "by-sa",
+"uid": "7dc59ec9-1a60-4371-8cd4-f8f8059fb0f7"
+},
+{
+"name": "Panthera tigris",
+"by": "Steven Traver",
+"license": "zero",
+"uid": "e148eabb-f138-43c6-b1e4-5cda2180485a"
+},
+{
+"name": "Parus atricapillus",
+"by": "Ferran Sayol",
+"license": "zero",
+"uid": "dfdfb59e-8126-44e1-a7a9-1bf698113e1c"
+},
+{
+"name": "Pecari tajacu",
+"by": "Steven Traver",
+"license": "zero",
+"uid": "44fb7d4f-6d59-432b-9583-a87490259789"
+},
+{
+"name": "Pelecanus",
+"by": "annaleeblysse",
+"license": "zero",
+"uid": "8bbf9dc4-b846-4757-9d93-191a3e37b16f"
+},
+{
+"name": "Phalacrocoracidae",
+"by": "L. Shyamal",
+"license": "by-sa",
+"uid": "5e8fdb17-4d66-43b3-8fb0-d9db616ec431"
+},
+{
+"name": "Pleuronectes platessa",
+"by": "Birgit Lang",
+"license": "by",
+"uid": "4c2220b9-68a8-4594-8dd8-229643e11c84"
+},
+{
+"name": "Podiceps auratus",
+"by": "Doug Backlund (photo), John E. McCormack, Michael G. Harvey, Brant C. Faircloth, Nicholas G. Crawford, Travis C. Glenn, Robb T. Brumfield & T. Michael Keesey",
+"license": "by",
+"uid": "59be555f-7a96-4608-ab71-35ab4f5e77e1"
+},
+{
+"name": "Procyon lotor",
+"by": "Steven Traver",
+"license": "zero",
+"uid": "52193065-f85e-4e4d-a677-11d08aed8c2e"
+},
+{
+"name": "Protostega gigas",
+"by": "Dmitry Bogdanov (vectorized by T. Michael Keesey)",
+"license": "by",
+"uid": "d0ba41b6-78d8-415a-ae57-24df5fc501ee"
+},
+{
+"name": "Pterosperma",
+"by": "Matt Crook",
+"license": "by-sa",
+"uid": "86a33ef6-914f-4eeb-ae61-216b8fc272ff"
+},
+{
+"name": "Quercus",
+"by": "MPF (vectorized by T. Michael Keesey)",
+"license": "by-sa",
+"uid": "0cf6da02-014b-4cfe-bbd9-f421c206b381"
+},
+{
+"name": "Rana aurora",
+"by": "Michael Scroggie, from original photograph by John Bettaso, USFWS (original photograph in public domain).",
+"license": "zero",
+"uid": "4042ad12-98d4-4761-becc-9684dc071f43"
+},
+{
+"name": "Rhamnaceae",
+"by": null,
+"license": "mark",
+"uid": "c7736301-2265-492d-90e5-35994d9dbfa5"
+},
+{
+"name": "Salientia",
+"by": "Nobu Tamura",
+"license": "by",
+"uid": "a3b917bc-142d-4314-aa82-2215f5487daf"
+},
+{
+"name": "Sciuridae",
+"by": "Catherine Yasuda",
+"license": "zero",
+"uid": "5ebe5f2c-2407-4245-a8fe-397466bb06da"
+},
+{
+"name": "Scomber australasicus",
+"by": "Robbie N. Cada (vectorized by T. Michael Keesey)",
+"license": "mark",
+"uid": "5ac54f3b-2422-4d31-9920-ec90c16d4fd5"
+},
+{
+"name": "Sirenia",
+"by": "Steven Traver",
+"license": "zero",
+"uid": "d88fc903-0deb-4b78-b2fd-7c15d206d3f9"
+},
+{
+"name": "Squilla mantis",
+"by": "T. Michael Keesey (after Mivart)",
+"license": "zero",
+"uid": "9ab896a7-9f73-4a24-b08b-539a4b860845"
+},
+{
+"name": "Sterna dougallii",
+"by": "Sharon Wegner-Larsen",
+"license": "zero",
+"uid": "f164783d-3bab-45f3-9885-c1b382202369"
+},
+{
+"name": "Tetraselmis",
+"by": "Matt Crook",
+"license": "by-sa",
+"uid": "4f663f83-4349-4d1c-8e76-1016d45c8077"
+},
+{
+"name": "Threskiornis aethiopicus",
+"by": "Steven Traver",
+"license": "zero",
+"uid": "ebd433a5-1cca-4559-a20b-7df17b247c65"
+},
+{
+"name": "Tursiops",
+"by": "Steven Traver",
+"license": "zero",
+"uid": "6682f694-1c10-4386-a6e5-361581400f15"
+},
+{
+"name": "Urodela",
+"by": "Mattia Menchetti / Yan Wong",
+"license": "zero",
+"uid": "f00121ab-a5c5-4bb4-8b88-51bd16122916"
+},
+{
+"name": "Ursini",
+"by": "Tracy A. Heath",
+"license": "zero",
+"uid": "5a5dafa2-6388-43b8-a15a-4fd21cd17594"
+},
+{
+"name": "Vulpes vulpes",
+"by": "Steven Traver",
+"license": "zero",
+"uid": "51b1b6e4-129d-41a6-bbbd-c3fab459c25f"
+}
+]
